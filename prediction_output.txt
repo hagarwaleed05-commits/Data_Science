@@ -1,0 +1,14 @@
+Price Per Unit                    14.0
+Quantity                           3.0
+Linear Regression: total         18.46
+Decision Tree: total              42.0
+Logistic Regression: class    Low sale
+Decision Tree: class          Low sale
+
+Price Per Unit                     41.0
+Quantity                           10.0
+Linear Regression: total         330.79
+Decision Tree: total              410.0
+Logistic Regression: class    High sale
+Decision Tree: class          High sale
+
